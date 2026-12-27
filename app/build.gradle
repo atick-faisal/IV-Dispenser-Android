@@ -92,6 +92,9 @@ dependencies {
     // ... Dagger Hilt
     implementation("com.google.dagger:hilt-android:$hilt_version")
     ksp("com.google.dagger:hilt-android-compiler:$hilt_version")
+    // Hilt can lag behind the latest Kotlin, so match its metadata reader to our Kotlin version.
+    // Remove once Hilt supports Kotlin 2.5: https://github.com/google/dagger/issues/5415
+    ksp("org.jetbrains.kotlin:kotlin-metadata-jvm:$kotlin_version")
 }
 
 // FIXME: Disabled configuration cache for safe-args plugin
