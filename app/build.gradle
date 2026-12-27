@@ -13,6 +13,7 @@ plugins {
 
 android {
     compileSdk = rootProject.ext.compile_sdk_version
+    compileSdkMinor = rootProject.ext.compile_sdk_minor_version
 
     defaultConfig {
         applicationId "dev.atick.dispenser"
