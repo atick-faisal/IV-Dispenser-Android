@@ -6,6 +6,7 @@ plugins {
 
 android {
     compileSdk = rootProject.ext.compile_sdk_version
+    compileSdkMinor = rootProject.ext.compile_sdk_minor_version
 
     defaultConfig {
         minSdk rootProject.ext.min_sdk_version
